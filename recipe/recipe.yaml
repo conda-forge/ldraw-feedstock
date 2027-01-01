@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  parts_version: "2610"
+  parts_version: "2612"
   mklist_version: "1.6"
 
 recipe:
@@ -10,7 +10,7 @@ recipe:
 
 source:
   - url: https://library.ldraw.org/library/updates/complete.zip
-    sha256: 023083918da2d3697c794fb4267975509584f3611b993095874206a803fa610f
+    sha256: ea08ea22ee337f6a6f4175e79c739fea64d68f971e8802dae465e20d626837df
 
 build:
   number: 0
